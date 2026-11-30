@@ -184,3 +184,21 @@ As datas e contagens numéricas nesta tabela são exemplos ilustrativos, não da
 | Categoria de livros e empréstimos associados: 25 (contagem ilustrativa). | É possível identificar as áreas de maior utilização. | Os empréstimos são agrupados pela categoria dos livros para comparar a procura por assunto; a contagem é apenas ilustrativa. |
 | Perfil “Bibliotecário” e permissões configuradas. | O bibliotecário pode registrar empréstimos e devoluções. | As permissões associadas ao perfil são comparadas com as operações solicitadas para determinar o acesso. |
 | Data prevista e data real de devolução, com a data real posterior à prevista. | A devolução ocorreu após o prazo. | As duas datas são comparadas no contexto do mesmo empréstimo. Isso não implica multa, funcionalidade fora do escopo do projeto. |
+
+
+## 10. Dados Estruturados e Não Estruturados
+
+No escopo atual, os dados são principalmente estruturados e organizados em campos padronizados. Os exemplos não estruturados abaixo são propostas opcionais, fora do escopo confirmado, e dependem de confirmação e ampliação do escopo. Poderiam ser armazenados em campos de texto ou documentos, mas seu conteúdo não segue um esquema semântico fixo.
+
+| Exemplo de Dado | Tipo (Estruturado / Não Estruturado) | Justificativa (Por que ele se classifica assim?) |
+| --- | --- | --- |
+| ISBN do livro. | Estruturado | Tem formato conhecido e pode ser armazenado em uma coluna própria com validações definidas. |
+| Matrícula do usuário. | Estruturado | É um identificador registrado em campo fixo, adequado para validação e consulta. |
+| Data do empréstimo e data prevista de devolução. | Estruturado | São valores de data armazenados em colunas padronizadas, permitindo comparação e controle de prazos. |
+| Status do exemplar. | Estruturado | É selecionado de um domínio de valores definido, como disponível, emprestado ou reservado. |
+| Posição na fila de reserva. | Estruturado | É um valor inteiro que pode ser armazenado em campo próprio e ordenado para controlar a fila. |
+| Sinopse livre do livro. | Não Estruturado — proposta opcional fora do escopo confirmado. | O conteúdo pode variar livremente e não segue um esquema semântico fixo; sua inclusão exige confirmar a ampliação do escopo. |
+| Observação sobre a conservação física do exemplar. | Não Estruturado — proposta opcional fora do escopo confirmado. | O texto pode descrever situações variadas sem campos semânticos padronizados; sua inclusão exige confirmar a ampliação do escopo. |
+| Relato livre de ocorrência na devolução. | Não Estruturado — proposta opcional fora do escopo confirmado. | A descrição pode ter formato e conteúdo variáveis, sem uma estrutura semântica previsível; sua inclusão exige confirmar a ampliação do escopo. |
+| Anotação de atendimento do bibliotecário. | Não Estruturado — proposta opcional fora do escopo confirmado. | O registro em texto livre pode conter informações diversas sem esquema semântico fixo; sua inclusão exige confirmar a ampliação do escopo. |
+| Observação livre associada a uma reserva. | Não Estruturado — proposta opcional fora do escopo confirmado. | O texto pode conter informações variadas sem estrutura semântica previsível; sua inclusão exige confirmar a ampliação do escopo. |
