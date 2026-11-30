@@ -167,3 +167,20 @@ Quando o livro está indisponível, o usuário pode solicitar uma reserva. O sis
 - **Editora:** representa a empresa responsável pela publicação de uma obra. Seus dados complementam a identificação bibliográfica e permitem pesquisar e organizar os livros por editora.
 - **Categoria:** representa o assunto ou área temática de um livro. Sua classificação permite organizar o acervo e localizar obras por tema.
 - **Perfil de Acesso:** representa um conjunto de permissões associado aos usuários do sistema, como bibliotecário ou administrador. É necessário para controlar quais operações cada pessoa pode realizar.
+
+
+## 9. Transformação de Dados em Informação
+
+As datas e contagens numéricas nesta tabela são exemplos ilustrativos, não dados reais do sistema.
+
+| Exemplo de Dado (Fato Bruto) | Exemplo de Informação (Dado com Contexto) | Contexto / Justificativa (Como o dado virou informação?) |
+| --- | --- | --- |
+| Status do exemplar: emprestado. | O exemplar não está disponível para um novo empréstimo. | O status do exemplar é interpretado no contexto da consulta de disponibilidade do acervo. |
+| Data prevista de devolução: 02/12/2026; data de referência: 30/11/2026 (datas ilustrativas). | A devolução está prevista para daqui a dois dias. | A data prevista é comparada com a data de referência para contextualizar o prazo restante. |
+| Posição da reserva na fila: 2 (posição ilustrativa). | Há uma solicitação à frente na fila de reserva. | A posição indica a ordem de atendimento em relação às demais solicitações do mesmo livro. |
+| Usuário e seus empréstimos ativos. | É possível consultar a quantidade de empréstimos ativos desse usuário. | Os empréstimos são relacionados ao usuário e contados considerando apenas os registros ainda ativos. |
+| ISBN de uma obra e nenhum exemplar disponível. | A obra está indisponível para empréstimo. | O ISBN identifica a obra, e a situação de disponibilidade é obtida considerando os status de seus exemplares. |
+| Total de empréstimos por ISBN em um período: 12 (contagem ilustrativa). | O livro identificado por esse ISBN foi o mais procurado no período. | Os empréstimos são agrupados por ISBN e comparados dentro do período analisado; a contagem é apenas ilustrativa. |
+| Categoria de livros e empréstimos associados: 25 (contagem ilustrativa). | É possível identificar as áreas de maior utilização. | Os empréstimos são agrupados pela categoria dos livros para comparar a procura por assunto; a contagem é apenas ilustrativa. |
+| Perfil “Bibliotecário” e permissões configuradas. | O bibliotecário pode registrar empréstimos e devoluções. | As permissões associadas ao perfil são comparadas com as operações solicitadas para determinar o acesso. |
+| Data prevista e data real de devolução, com a data real posterior à prevista. | A devolução ocorreu após o prazo. | As duas datas são comparadas no contexto do mesmo empréstimo. Isso não implica multa, funcionalidade fora do escopo do projeto. |
