@@ -154,3 +154,16 @@ O bibliotecário registra a devolução do exemplar emprestado. O sistema encerr
 ### Reserva
 
 Quando o livro está indisponível, o usuário pode solicitar uma reserva. O sistema registra a solicitação na fila e controla sua posição e a disponibilidade dos exemplares para atendimento.
+
+
+## 8. Principais Entidades do Sistema
+
+- **Livro:** representa a obra bibliográfica, com dados como título, ISBN e ano de publicação. Esses dados são necessários para identificar, catalogar e pesquisar as obras do acervo.
+- **Exemplar:** representa cada unidade física de um livro. Seu registro permite controlar disponibilidade, localização e situação individual, como disponível, emprestado ou reservado.
+- **Usuário:** representa alunos, professores e demais pessoas autorizadas a utilizar a biblioteca. Seus dados permitem identificar quem realiza empréstimos e reservas e acompanhar suas movimentações.
+- **Empréstimo:** registra a retirada de um exemplar por um usuário, incluindo as datas e a situação da operação. É necessário para controlar prazos, devoluções e o histórico de circulação.
+- **Reserva:** registra a solicitação de um usuário por um livro indisponível e sua posição na fila. É necessária para organizar a demanda e acompanhar o atendimento quando houver disponibilidade.
+- **Autor:** representa quem escreveu ou participou da criação de uma obra. Armazenar seus dados permite relacioná-los aos livros e facilitar a consulta ao catálogo.
+- **Editora:** representa a empresa responsável pela publicação de uma obra. Seus dados complementam a identificação bibliográfica e permitem pesquisar e organizar os livros por editora.
+- **Categoria:** representa o assunto ou área temática de um livro. Sua classificação permite organizar o acervo e localizar obras por tema.
+- **Perfil de Acesso:** representa um conjunto de permissões associado aos usuários do sistema, como bibliotecário ou administrador. É necessário para controlar quais operações cada pessoa pode realizar.
